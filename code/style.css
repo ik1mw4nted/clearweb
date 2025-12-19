@@ -1,0 +1,177 @@
+@font-face {
+    font-family: 'Futura PT Book';
+    font-style: normal;
+    font-weight: normal;
+    src: local('Futura PT Book'), url('FuturaCyrillicBook.woff') format('woff');
+    }
+    
+
+    @font-face {
+    font-family: 'Futura PT Light';
+    font-style: normal;
+    font-weight: normal;
+    src: local('Futura PT Light'), url('FuturaCyrillicLight.woff') format('woff');
+    }
+    
+
+    @font-face {
+    font-family: 'Futura PT Medium';
+    font-style: normal;
+    font-weight: normal;
+    src: local('Futura PT Medium'), url('FuturaCyrillicMedium.woff') format('woff');
+    }
+    
+
+    @font-face {
+    font-family: 'Futura PT Demi';
+    font-style: normal;
+    font-weight: normal;
+    src: local('Futura PT Demi'), url('FuturaCyrillicDemi.woff') format('woff');
+    }
+    
+
+    @font-face {
+    font-family: 'Futura PT Heavy';
+    font-style: normal;
+    font-weight: normal;
+    src: local('Futura PT Heavy'), url('FuturaCyrillicHeavy.woff') format('woff');
+    }
+    
+
+    @font-face {
+    font-family: 'Futura PT Bold';
+    font-style: normal;
+    font-weight: normal;
+    src: local('Futura PT Bold'), url('FuturaCyrillicBold.woff') format('woff');
+    }
+    
+
+    @font-face {
+    font-family: 'Futura PT Extra Bold';
+    font-style: normal;
+    font-weight: normal;
+    src: local('Futura PT Extra Bold'), url('FuturaCyrillicExtraBold.woff') format('woff');
+    }
+
+
+/* /////////////////////////////////// */
+
+* {
+    color: black;
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+background-color: rgb(255, 255, 255);
+color: aliceblue;
+}
+
+h1 {
+    font-family: Futura ;
+font-size: 3rem;
+font-weight: 600;
+letter-spacing: -0.1rem;
+line-height: 1;
+}
+
+a { color: #000000;
+    text-decoration: none;
+    font-size: 1.45rem;
+    font-weight: 550;
+    line-height: 1;
+    display: flex;
+}
+
+a:hover {
+color: #ff799c;
+}
+
+
+
+video {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  min-width: 100%;
+  min-height: 100%;
+  width: auto;
+  height: auto;
+  transform: translate(-50%, -50%);
+  z-index: -1;
+  object-fit: cover;
+}
+
+.logo {
+  width: 120px;
+  height: 40px;
+  background: rgb(197, 136, 136); 
+  background-image: url("assets/assets/noun-abstract-6016584.svg");
+  background-size: contain;
+  background-repeat: no-repeat;
+}
+
+.navmainlogo {
+    font-family: Futura;
+    color: rgb(0, 0, 0);
+    font-size:2rem;
+    font-weight: 600;
+    letter-spacing: -0.05rem;
+    line-height: 1;
+}
+
+a.navmainlogo:hover {
+    color: #000000;
+    }
+
+nav { position: fixed;
+    width: 100%;
+    padding: 2rem;
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+z-index: 2;
+border-bottom: 0.10rem solid #530909;
+}
+
+nav .navlinks {
+    display: flex;
+    gap: 1.50rem;
+}
+
+
+.hero {
+    position: relative;
+    width: 100%;
+    height: 100svh;
+}
+
+
+.hero img#glassTexture {
+    display:none ;
+}
+
+.hero-content {
+    position: absolute;
+    left: 0;
+    bottom: 0;
+    width: 100%;
+    padding: 2rem;
+    display: flex;
+justify-content: space-between ;
+align-items: flex-end ;
+}
+
+  .hero-content h1 {
+    width: 60%;
+  } 
+
+  @media (max-width: 1000px) {
+.hero-content {
+align-items: flex-start; flex-direction: column-reverse;
+gap: 1rem;}
+
+.hero-content h1 {width: 100%;
+}
+}
